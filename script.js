@@ -27,3 +27,31 @@ photos.forEach((photo) => {
   const image = photo.querySelector('img');
   photo.style.setProperty('--photo-glow', `url(${JSON.stringify(image.src)})`);
 });
+
+const themeButton = document.querySelector('.theme-toggle');
+const page = document.documentElement;
+
+function setTheme(theme) {
+  page.dataset.theme = theme;
+  themeButton.setAttribute('aria-pressed', String(theme === 'light'));
+}
+
+try {
+  if (localStorage.getItem('photographer-theme') === 'light') {
+    setTheme('light');
+  }
+} catch {
+  // The toggle still works if browser storage is unavailable.
+}
+
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+  const theme = page.dataset.theme === 'light' ? 'dark' : 'light';
+  setTheme(theme);
+
+  try {
+    localStorage.setItem('photographer-theme', theme);
+  } catch {
+    // Keep the chosen theme for the current page.
+  }
+});

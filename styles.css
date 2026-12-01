@@ -381,3 +381,60 @@ h2 {
 address a {
   color: #ffd0b6;
 }
+
+.theme-toggle {
+  min-height: 44px;
+  padding: .6rem .9rem;
+  border: 1px solid #ffffff80;
+  border-radius: 999px;
+  background: #151311;
+  color: #fff7ec;
+  font: inherit;
+  font-size: .88rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: #ff995b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --paper: #fff9f2;
+  --ink: #281b16;
+  --muted: #624c41;
+  --line: #d8baac;
+  --accent: #9a3c17;
+}
+
+[data-theme="light"] body {
+  background: var(--paper);
+}
+
+[data-theme="light"] .masthead,
+[data-theme="light"] .hero .shell,
+[data-theme="light"] .hero .intro-copy {
+  color: #fff7ec;
+}
+
+[data-theme="light"] .masthead a:not(.nav-contact):hover {
+  color: #ffc5a2;
+}
+
+[data-theme="light"] .theme-toggle {
+  background: #fff7ec;
+  border-color: #fff7ec;
+  color: #281b16;
+}
+
+[data-theme="light"] .filters button[aria-pressed="true"] {
+  color: #fff7ec;
+}
+
+[data-theme="light"] .contact {
+  background: #f7e5d8;
+}
+
+[data-theme="light"] address a {
+  color: var(--accent);
+}
