@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photographer portfolio and CV. Weddings, events, and product photography.">
+  <title>Shuja Khaled Alsbih — Photographer</title>
+  <link rel="icon" href="images/camera.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="#top">
+      <img src="images/camera.svg" width="32" height="32" alt="">
+      Shuja Khaled Alsbih
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#experience">Experience</a>
+      <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <div class="shell">
+        <p class="eyebrow">Photographer</p>
+        <h1 id="name">Shuja Khaled Alsbih</h1>
+        <p class="intro-copy">“A photograph gives a passing moment somewhere to stay.”</p>
+        <a class="button" href="#portfolio">View portfolio <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="hero-photo" src="images/horse.jpg" alt="Black-and-white portrait of a horse in profile" fetchpriority="high">
+    </section>
+
+    <div class="shell">
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <figure class="portrait">
+          <img src="images/profile.jpg" alt="Shuja Khaled Alsbih looking through a camera" loading="lazy">
+        </figure>
+        <div>
+          <h2 id="about-title">About me</h2>
+          <p>I’m Shuja Khaled Alsbih, a photographer with five years of experience shooting weddings, events, and products. I’ve worked with several organizations, including Shaqra University and the Ministry of Agriculture.</p>
+          <p class="student-id">University ID <span>446460741</span></p>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio" aria-labelledby="work-title">
+        <div class="section-top">
+          <h2 id="work-title">Portfolio</h2>
+          <div class="filters" role="group" aria-label="Filter portfolio" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="automotive" aria-pressed="false">Automotive</button>
+            <button type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+            <button type="button" data-filter="equine" aria-pressed="false">Equine</button>
+            <button type="button" data-filter="portraits" aria-pressed="false">Portraits</button>
+            <button type="button" data-filter="studio" aria-pressed="false">Studio</button>
+          </div>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="gallery">
+          <figure data-category="automotive">
+            <img src="images/mustang-wide.jpg" alt="A teal Ford Mustang parked on patterned red rugs" loading="lazy">
+          </figure>
+          <figure data-category="equine">
+            <img src="images/horse.jpg" alt="A side-lit horse in black and white" loading="lazy">
+          </figure>
+          <figure data-category="automotive">
+            <img src="images/classic-night.jpg" alt="A classic sedan with glowing taillights beside an illuminated building" loading="lazy">
+          </figure>
+          <figure data-category="automotive">
+            <img src="images/bonneville.jpg" alt="A red Pontiac Bonneville in a row of classic cars beneath string lights" loading="lazy">
+          </figure>
+          <figure class="gallery-wide" data-category="equine">
+            <img src="images/horse-eye.jpg" alt="Close-up of a horse’s eye and bridle" loading="lazy">
+          </figure>
+          <figure data-category="portraits">
+            <img src="images/formal-portrait.jpg" alt="A man in glasses and a gold-trimmed bisht" loading="lazy">
+          </figure>
+          <figure data-category="portraits">
+            <img src="images/seated-portrait.jpg" alt="A smiling man in glasses and a red-and-white shemagh" loading="lazy">
+          </figure>
+          <figure data-category="architecture">
+            <img src="images/courtyard.jpg" alt="White-trimmed arches beneath an open courtyard roof" loading="lazy">
+          </figure>
+          <figure data-category="automotive">
+            <img src="images/mustang-headlights.jpg" alt="Front view of a teal Ford Mustang with its headlights on" loading="lazy">
+          </figure>
+          <figure data-category="portraits">
+            <img src="images/prayer-beads.jpg" alt="Black-and-white close-up of a hand holding prayer beads" loading="lazy">
+          </figure>
+          <figure data-category="studio">
+            <img src="images/studio-setup.jpg" alt="A camera, softboxes, and a gold reflector in a photography studio" loading="lazy">
+          </figure>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div>
+          <p class="experience-copy">Organizations I’ve worked with</p>
+          <ul class="organizations">
+            <li>Shaqra University</li>
+            <li>Ministry of Agriculture</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>Available for wedding, event, and product photography inquiries.</p>
+        </div>
+        <address>
+          <a href="mailto:s446460741@std.su.edu.sa">s446460741@std.su.edu.sa</a>
+          <a href="tel:+966506176176">0506176176</a>
+        </address>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
